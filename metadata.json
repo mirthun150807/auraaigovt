@@ -1,0 +1,6 @@
+{
+  "name": "AURA - AI Citizen Companion",
+  "description": "Next-Gen AI-powered digital governance platform that acts as an intelligent citizen twin and government companion.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
